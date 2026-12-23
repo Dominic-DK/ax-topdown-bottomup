@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>탑다운과 바텀업의 역설: 한국 기업 리더 100인 AX 트레이드오프 시뮬레이션과 10인 심층 인터뷰</title>
+  <meta name="description" content="탑다운을 하려면 바텀업이 필요하고, 바텀업을 하려면 탑다운이 필요하다. Nemotron-Personas-Korea 100만 명 중 혁신 지향 리더 100명 설문과 오너·임원·기획 리더 10명의 1:1 격리 심층 인터뷰 전문.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Cpath d='M9 11h14M16 11v12' stroke='%2360A5FA' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark">탑다운과 바텀업의 역설</a>
+      <nav class="site-nav" aria-label="주요 섹션">
+        <a href="#deadlock">교착의 구조</a>
+        <a href="#interviews">10인 심층 대담</a>
+        <a href="#distribution">100인 전이 분포</a>
+        <a href="#methodology">방법과 한계</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="masthead">
+      <div class="container">
+        <h1>탑다운을 하려면 바텀업이 필요하고, 바텀업을 하려면 탑다운이 필요하다</h1>
+        <p class="masthead-copy">
+          AX 의지가 있는 한국 기업 오너·임원·실행 리더 100명에게 전사 워크플로우 개편과 임원 직접 학습의 트레이드오프를 물었습니다. 찬반이 극명하게 갈린 5명과 가장 현실적인 중도파 5명, 총 10명의 6턴 격리 인터뷰 전문을 공개합니다.
+        </p>
+        <p class="epistemic-line">
+          합성 응답 · 검증 전 가설: NVIDIA Nemotron-Personas-Korea 100만 명 중 혁신 지향 리더 100명 층화 추출 및 6-게이트 감사 통과 기록이며, 현실 도입률 기준선은 McKinsey State of AI 2026과 국내 기업 공개 조사를 따릅니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="deadlock-section" id="deadlock" aria-labelledby="deadlock-heading">
+      <div class="container">
+        <h2 id="deadlock-heading">왜 전사 AX는 시작도 하기 전에 교착에 빠지는가</h2>
+        <div class="deadlock-layout">
+          <div class="deadlock-prose">
+            <p>
+              공급자가 정석대로 제안하는 해법은 명확합니다. 파편화된 전사 워크플로우를 뜯어고쳐 부서 간 재취합과 재작업 같은 보이지 않는 내부 비용을 줄이고, 임원 본인이 직접 교육받아 능률을 높이는 것입니다. 실제로 McKinsey 2026 조사에서도 AI 도입 기업은 89%에 달하지만 영업이익 개선을 본 고성과 기업은 6%뿐이며, 그 고성과 기업의 75%가 워크플로우를 재설계했고 리더 숙련도가 높을 때 성과 확률이 4배 뛰었습니다.
+            </p>
+            <p>
+              그러나 이 정공법을 현장에 그대로 내밀면 오너 상위 36%(전체 23%)만 즉시 수용하고 나머지 대다수는 멈춰 섭니다. 위에서 양식부터 내리꽂으면 바닥의 수기 장부와 숙련 현장이 멈추고, 아래에서 흐름을 다듬어 올려도 임원이 옛날 보고서를 찾으면 2주 만에 실무 독박으로 돌아가기 때문입니다.
+            </p>
+
+            <fieldset class="mode-fieldset">
+              <legend class="visually-hidden">조직 접근 방식 비교</legend>
+              <div class="segmented-radios" role="radiogroup" aria-label="조직 접근 방식 선택">
+                <label class="seg-option">
+                  <input type="radio" name="loop-mode" value="topdown">
+                  <span>탑다운 강행 시</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="loop-mode" value="bottomup">
+                  <span>바텀업 단독 시</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="loop-mode" value="pod" checked>
+                  <span>주류 5인의 최소 루프</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="loop-readout" id="loop-readout" aria-live="polite">
+              <h3 id="loop-title">결재권자 1명과 직속 참모 3-5명의 최소 완결 루프</h3>
+              <p id="loop-desc">
+                현장 인부와 타 본부 기득권에는 불간섭 철벽을 치고, 도장을 찍는 임원 1명(탑)과 원천 데이터를 올리는 직속 실무·참모 3-5명(바텀)만 한 묶음으로 가둡니다. 차주 실제 회의 안건 하나로 바닥 데이터 정제부터 월요일 15분 화면 직접 결재까지 한 바퀴를 먼저 돌릴 때 교착이 풀립니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="deadlock-diagram-wrap">
+            <svg id="deadlock-svg" class="deadlock-svg" viewBox="0 0 520 380" role="img" aria-labelledby="svg-title svg-desc">
+              <title id="svg-title">탑다운과 바텀업의 교착 및 최소 루프 구조도</title>
+              <desc id="svg-desc">경영진 결재 루틴과 현업 원천 데이터 흐름이 서로를 필요로 하는 순환 구조를 보여줍니다.</desc>
+              <defs>
+                <marker id="arrow-cobalt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"></path>
+                </marker>
+                <marker id="arrow-alert" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"></path>
+                </marker>
+                <marker id="arrow-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"></path>
+                </marker>
+              </defs>
+
+              <rect x="16" y="16" width="488" height="348" rx="12" fill="#0F172A"></rect>
+
+              <rect id="svg-pod-fence" x="44" y="36" width="432" height="254" rx="10" fill="none" stroke="#34D399" stroke-width="2" stroke-dasharray="7 5"></rect>
+              <text id="svg-fence-label" x="260" y="58" text-anchor="middle" fill="#6EE7B7" font-size="13.5" font-weight="600">현장·타 본부 불간섭 경계 (임원 1 + 직속 참모 3-5명)</text>
+
+              <rect x="88" y="74" width="344" height="68" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1.5"></rect>
+              <text x="260" y="102" text-anchor="middle" fill="#F8FAFC" font-size="15.5" font-weight="700">탑다운: 오너·담당 임원 결재권자</text>
+              <text id="svg-top-sub" x="260" y="125" text-anchor="middle" fill="#CBD5E1" font-size="13.5">종이 요약본 폐기 · 차주 실물 안건으로 15분 화면 결재</text>
+
+              <rect x="88" y="204" width="344" height="68" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1.5"></rect>
+              <text x="260" y="232" text-anchor="middle" fill="#F8FAFC" font-size="15.5" font-weight="700">바텀업: 직속 기획·설계·공무 실무진</text>
+              <text id="svg-bot-sub" x="260" y="255" text-anchor="middle" fill="#CBD5E1" font-size="13.5">양식 이중화 없이 단일 원장 정제 · 야간 재취합 반감</text>
+
+              <path id="svg-left-arc" d="M 88 112 C 52 132, 52 216, 84 236" fill="none" stroke="#34D399" stroke-width="2.5" marker-end="url(#arrow-ok)"></path>
+              <path id="svg-right-arc" d="M 432 236 C 468 216, 468 132, 436 112" fill="none" stroke="#34D399" stroke-width="2.5" marker-end="url(#arrow-ok)"></path>
+
+              <rect x="44" y="306" width="432" height="42" rx="6" fill="#1E293B"></rect>
+              <text id="svg-verdict" x="260" y="332" text-anchor="middle" fill="#6EE7B7" font-size="14" font-weight="600">결과: 6-8주 내 검토 리드타임 50% 단축 실증 후 전사 표준으로 확장</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interviews-section" id="interviews" aria-labelledby="interviews-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 id="interviews-heading">오너·임원·실행 리더 10인 격리 심층 대담 전문</h2>
+            <p class="section-sub">
+              타 응답자의 발언을 전혀 볼 수 없는 1인 1격리 환경에서 6턴씩 꼬리 질문을 던졌습니다. 브라우저 페이지 내 검색(Cmd+F 또는 Ctrl+F)으로 키워드를 찾으면 숨겨진 인터뷰 탭도 자동으로 열립니다.
+            </p>
+          </div>
+
+          <div class="controls-bar">
+            <fieldset class="filter-fieldset">
+              <legend class="visually-hidden">인터뷰 그룹 필터</legend>
+              <div class="segmented-radios" role="radiogroup" aria-label="인터뷰 그룹 필터">
+                <label class="seg-option">
+                  <input type="radio" name="group-filter" value="all" checked>
+                  <span>전체 10인</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="group-filter" value="extreme">
+                  <span>극명한 분기 5인</span>
+                </label>
+                <label class="seg-option">
+                  <input type="radio" name="group-filter" value="mainstream">
+                  <span>무난한 주류 5인</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="view-switches">
+              <label class="toggle-check">
+                <input type="checkbox" id="highlight-quotes" checked>
+                <span>핵심 속내 밑줄 보기</span>
+              </label>
+              <label class="toggle-check">
+                <input type="checkbox" id="continuous-mode">
+                <span>10인 연속 펼쳐 읽기</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div id="tabbed-stage" class="tabbed-stage">
+          <div class="tablist-scroller scroller" id="interview-tablist" role="tablist" aria-label="심층 인터뷰 대상자 10인">
+          </div>
+          <div class="tabpanels-stack" id="interview-panels">
+          </div>
+        </div>
+
+        <div id="continuous-stage" class="continuous-stage" hidden>
+          <div class="continuous-toolbar">
+            <p id="continuous-count">총 10명의 6턴 인터뷰 녹취록</p>
+            <label class="toggle-check">
+              <input type="checkbox" id="expand-all-details" checked>
+              <span>전체 인터뷰 펼치기</span>
+            </label>
+          </div>
+          <div id="continuous-list" class="continuous-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="distribution-section" id="distribution" aria-labelledby="dist-heading">
+      <div class="container">
+        <h2 id="dist-heading">혁신 지향 리더 100명의 1차 기대와 2차 트레이드오프 분화</h2>
+        <p class="section-sub">
+          1차에서 17%를 차지했던 기존 방식 유지 턴키 툴 환상은 2차에서 사실 브리프(워크플로우 미개편 시 실패 통계와 본안의 3대 대가)를 확인한 직후 2%로 소멸했습니다. 그러나 그 이탈표는 정공법 하나로 모이지 않고 네 갈래로 정확히 갈라졌습니다.
+        </p>
+
+        <div tabindex="0" role="region" aria-labelledby="transition-table-caption" class="table-wrapper">
+          <table class="data-table">
+            <caption id="transition-table-caption">역할별 2차 최종 선호 AX 방식 및 본안 수용률 (각 25명, 총 100명)</caption>
+            <thead>
+              <tr>
+                <th scope="col">리더 세그먼트</th>
+                <th scope="col">정공법 본안 (전사개편+임원학습)</th>
+                <th scope="col">임원·참모 코파일럿 선행</th>
+                <th scope="col">가시적 단일 병목 우선</th>
+                <th scope="col">기존 유지 턴키 툴</th>
+                <th scope="col">재무 ROI 입증 전 보류</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">기업 대표이사·오너 (25명)</th>
+                <td class="num-strong">36% (9명)</td>
+                <td>20% (5명)</td>
+                <td>16% (4명)</td>
+                <td>0% (0명)</td>
+                <td>28% (7명)</td>
+              </tr>
+              <tr>
+                <th scope="row">금융·IT·전략 고위 임원 (25명)</th>
+                <td>28% (7명)</td>
+                <td class="num-strong">28% (7명)</td>
+                <td>16% (4명)</td>
+                <td>0% (0명)</td>
+                <td>28% (7명)</td>
+              </tr>
+              <tr>
+                <th scope="row">제조·물류·운영 고위 임원 (25명)</th>
+                <td>12% (3명)</td>
+                <td>28% (7명)</td>
+                <td class="num-strong">32% (8명)</td>
+                <td>0% (0명)</td>
+                <td>28% (7명)</td>
+              </tr>
+              <tr>
+                <th scope="row">전사 워크플로우 실행 리더 (25명)</th>
+                <td>16% (4명)</td>
+                <td>24% (6명)</td>
+                <td class="num-strong">32% (8명)</td>
+                <td>8% (2명)</td>
+                <td>20% (5명)</td>
+              </tr>
+              <tr class="summary-row">
+                <th scope="row">전체 100명 합계 (1차 대비)</th>
+                <td>23% (1차 17%)</td>
+                <td>25% (1차 19%)</td>
+                <td>24% (1차 34%)</td>
+                <td>2% (1차 17%)</td>
+                <td>26% (1차 13%)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="split-insights">
+          <div class="insight-col">
+            <h3>오너가 실제로 원한 것</h3>
+            <p>
+              돈 벌어오는 현장 본업의 평화는 절대 깨지 않은 채, 사장인 내가 밤마다 서류를 다시 검산하고 사람에게 묶여 시달리는 시간을 줄여 달라는 요구였습니다. 정공법 본안을 택한 상위 36% 오너조차 본질적인 욕망은 보이지 않는 비용 절감 자체보다 직원이 바뀌어도 흔들리지 않는 오너 본인의 완벽한 경영 통제력이었습니다.
+            </p>
+          </div>
+          <div class="insight-col">
+            <h3>월급 임원이 실제로 원한 것</h3>
+            <p>
+              임기 안에 대표와 이사회에 내밀 수 있는 확실한 손익계산서 숫자 하나와 무사고·체면 보장이었습니다. 숙련 반장의 수기 수첩을 건드려 라인이 멈추는 사고를 피하고, 젊은 직원들 앞 단체 교육 대신 직속 참모 소수와 다음 주 실제 회의 안건으로 조용히 코칭받아 아랫사람 보고 거품을 꿰뚫어 보는 무기를 원했습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method-section" id="methodology" aria-labelledby="method-heading">
+      <div class="container">
+        <h2 id="method-heading">조사 설계, 6-게이트 검증 및 인식론적 한계</h2>
+        <div class="method-grid">
+          <div>
+            <h3>모집단 추출과 2단계 프로토콜</h3>
+            <p>
+              KOSIS 등 대한민국 실제 인구통계 분포를 반영한 NVIDIA Nemotron-Personas-Korea 100만 명 데이터셋에서 자동화·디지털·데이터·프로세스 혁신 서사를 보유한 현직 리더만 층화 추출했습니다. 대표이사 610명, 제조·운영 임원 2,161명, 금융·IT·전략 임원 3,090명, 실행 리더 8,069명 모집단에서 각 25명씩 무손실 26컬럼 프로필을 표집했습니다.
+            </p>
+            <p>
+              1차 블라인드 탐색 후 2차에서 대칭적 트레이드오프 브리프와 1차 분포 요약을 재주입해 입장 변화를 측정했고, 극단 분기 5인과 중도 주류 5인을 격리 컨텍스트에서 6턴씩 심층 인터뷰했습니다.
+            </p>
+          </div>
+          <div>
+            <h3>결정론 감사 결과와 현실 검증 과제</h3>
+            <p>
+              6-게이트 감사 결과 원본 UUID 정합성 오류 0건(G1), 인터뷰 내 143개 인라인 정성 코드의 발화 원문 부분 문자열 일치율 100%(G2), 서브그룹 분기 가시화(G3), 10인 인터뷰 간 어휘 수렴도 평균 Jaccard 0.0758(G4 기준 0.35 미만 통과)을 확인했습니다.
+            </p>
+            <p>
+              단, 본 결과는 합성 페르소나 기반의 사전 가설 탐색이므로 실제 B2B 계약 단가 협상이나 4-8주 현업 개편 피로 누적 후의 중도 이탈률을 대체할 수 없습니다. 최종 의사결정 전 실제 오너·임원 미팅 A/B 검증이 필수입니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>한국 기업 AX 트레이드오프 합성 리서치 아카이브 (2026. 12) · Nemotron-Personas-Korea CC BY 4.0 기반</p>
+      <a href="#top">맨 위로 이동</a>
+    </div>
+  </footer>
+
+  <script src="./interviews-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
